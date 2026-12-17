@@ -9,8 +9,7 @@
         },
         "files": [
             "helpers.php",
-            "vendor-static/guzzlehttp/guzzle/src/functions_include.php",
-            "vendor-static/guzzlehttp/psr7/src/functions_include.php"
+            "vendor-static/guzzlehttp/guzzle/src/functions_include.php"
         ],
         "exclude-from-classmap": [
             "vendor/illuminate/"
@@ -20,10 +19,12 @@
         "wedevelopcoffee/wpower": "2.2.*",
         "viison/address-splitter": "^0.3.2",
         "openprovider/rest-client-php": "v2.2.3-beta",
-        "symfony/serializer": "^5.2",
+        "symfony/serializer": "^5.4.56",
         "psr/log": "^1.1",
         "symfony/property-access": "^5.2",
-        "guzzlehttp/psr7": "^1.7"
+        "guzzlehttp/guzzle": "^7.15.2",
+        "guzzlehttp/psr7": "^2.13.8",
+        "psr/http-message": "^1.1"
     },
     "require-dev": {
         "phpunit/phpunit": "^9.5",

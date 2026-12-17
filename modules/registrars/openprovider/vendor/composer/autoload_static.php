@@ -23,27 +23,26 @@ class ComposerStaticInit9a29979374213b4116ca45940115c24f
         '7b11c4dc42b3b3023073cb14e519683c' => __DIR__ . '/..' . '/ralouphie/getallheaders/src/getallheaders.php',
         '2dcc1fe700145c8f64875eb0ae323e56' => __DIR__ . '/../..' . '/helpers.php',
         'ca20aaae4a3fe829235e329cd2617217' => __DIR__ . '/../..' . '/vendor-static/guzzlehttp/guzzle/src/functions_include.php',
-        'bec47d8cabb65f363f596b618b5c88f1' => __DIR__ . '/../..' . '/vendor-static/guzzlehttp/psr7/src/functions_include.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'p' => 
+        'p' =>
         array (
             'phpmock\\mockery\\' => 16,
             'phpmock\\integration\\' => 20,
             'phpmock\\' => 8,
             'phpDocumentor\\Reflection\\' => 25,
         ),
-        'W' => 
+        'W' =>
         array (
             'Webmozart\\Assert\\' => 17,
             'WeDevelopCoffee\\wPower\\' => 23,
         ),
-        'V' => 
+        'V' =>
         array (
             'VIISON\\AddressSplitter\\' => 23,
         ),
-        'S' => 
+        'S' =>
         array (
             'Symfony\\Polyfill\\Php80\\' => 23,
             'Symfony\\Polyfill\\Mbstring\\' => 26,
@@ -55,7 +54,7 @@ class ComposerStaticInit9a29979374213b4116ca45940115c24f
             'Symfony\\Component\\PropertyInfo\\' => 31,
             'Symfony\\Component\\PropertyAccess\\' => 33,
         ),
-        'P' => 
+        'P' =>
         array (
             'Psr\\Log\\' => 8,
             'Psr\\Http\\Message\\' => 17,
@@ -65,7 +64,7 @@ class ComposerStaticInit9a29979374213b4116ca45940115c24f
             'PhpDocReader\\' => 13,
             'PHPStan\\PhpDocParser\\' => 21,
         ),
-        'O' => 
+        'O' =>
         array (
             'Openprovider\\Api\\Rest\\Client\\Tld\\' => 33,
             'Openprovider\\Api\\Rest\\Client\\Template\\' => 38,
@@ -82,25 +81,25 @@ class ComposerStaticInit9a29979374213b4116ca45940115c24f
             'OpenProvider\\WhmcsRegistrar\\' => 28,
             'OpenProvider\\' => 13,
         ),
-        'M' => 
+        'M' =>
         array (
             'Mockery\\' => 8,
         ),
-        'L' => 
+        'L' =>
         array (
             'Laravel\\SerializableClosure\\' => 28,
         ),
-        'I' => 
+        'I' =>
         array (
             'Invoker\\' => 8,
         ),
-        'G' => 
+        'G' =>
         array (
             'GuzzleHttp6\\Psr7\\' => 17,
             'GuzzleHttp6\\Promise\\' => 20,
             'GuzzleHttp6\\' => 12,
         ),
-        'D' => 
+        'D' =>
         array (
             'Doctrine\\Instantiator\\' => 22,
             'Doctrine\\Deprecations\\' => 22,
@@ -110,194 +109,195 @@ class ComposerStaticInit9a29979374213b4116ca45940115c24f
     );
 
     public static $prefixDirsPsr4 = array (
-        'phpmock\\mockery\\' => 
+        'phpmock\\mockery\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-mock/php-mock-mockery/classes',
         ),
-        'phpmock\\integration\\' => 
+        'phpmock\\integration\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-mock/php-mock-integration/classes',
         ),
-        'phpmock\\' => 
+        'phpmock\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-mock/php-mock/classes',
             1 => __DIR__ . '/..' . '/php-mock/php-mock/tests',
         ),
-        'phpDocumentor\\Reflection\\' => 
+        'phpDocumentor\\Reflection\\' =>
         array (
             0 => __DIR__ . '/..' . '/phpdocumentor/reflection-docblock/src',
             1 => __DIR__ . '/..' . '/phpdocumentor/type-resolver/src',
             2 => __DIR__ . '/..' . '/phpdocumentor/reflection-common/src',
         ),
-        'Webmozart\\Assert\\' => 
+        'Webmozart\\Assert\\' =>
         array (
             0 => __DIR__ . '/..' . '/webmozart/assert/src',
         ),
-        'WeDevelopCoffee\\wPower\\' => 
+        'WeDevelopCoffee\\wPower\\' =>
         array (
             0 => __DIR__ . '/..' . '/wedevelopcoffee/wpower/src',
         ),
-        'VIISON\\AddressSplitter\\' => 
+        'VIISON\\AddressSplitter\\' =>
         array (
             0 => __DIR__ . '/..' . '/viison/address-splitter/src',
         ),
-        'Symfony\\Polyfill\\Php80\\' => 
+        'Symfony\\Polyfill\\Php80\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php80',
         ),
-        'Symfony\\Polyfill\\Mbstring\\' => 
+        'Symfony\\Polyfill\\Mbstring\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-mbstring',
         ),
-        'Symfony\\Polyfill\\Intl\\Normalizer\\' => 
+        'Symfony\\Polyfill\\Intl\\Normalizer\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-intl-normalizer',
         ),
-        'Symfony\\Polyfill\\Intl\\Grapheme\\' => 
+        'Symfony\\Polyfill\\Intl\\Grapheme\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-intl-grapheme',
         ),
-        'Symfony\\Polyfill\\Ctype\\' => 
+        'Symfony\\Polyfill\\Ctype\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-ctype',
         ),
-        'Symfony\\Component\\String\\' => 
+        'Symfony\\Component\\String\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/string',
         ),
-        'Symfony\\Component\\Serializer\\' => 
+        'Symfony\\Component\\Serializer\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/serializer',
         ),
-        'Symfony\\Component\\PropertyInfo\\' => 
+        'Symfony\\Component\\PropertyInfo\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/property-info',
         ),
-        'Symfony\\Component\\PropertyAccess\\' => 
+        'Symfony\\Component\\PropertyAccess\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/property-access',
         ),
-        'Psr\\Log\\' => 
+        'Psr\\Log\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/log/Psr/Log',
         ),
-        'Psr\\Http\\Message\\' => 
+        'Psr\\Http\\Message\\' =>
         array (
-            0 => __DIR__ . '/..' . '/psr/http-message/src',
+            0 => __DIR__ . '/..' . '/psr/http-factory/src',
+            1 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
-        'Psr\\Http\\Client\\' => 
+        'Psr\\Http\\Client\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-client/src',
         ),
-        'Psr\\Container\\' => 
+        'Psr\\Container\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/container/src',
         ),
-        'PhpParser\\' => 
+        'PhpParser\\' =>
         array (
             0 => __DIR__ . '/..' . '/nikic/php-parser/lib/PhpParser',
         ),
-        'PhpDocReader\\' => 
+        'PhpDocReader\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-di/phpdoc-reader/src/PhpDocReader',
         ),
-        'PHPStan\\PhpDocParser\\' => 
+        'PHPStan\\PhpDocParser\\' =>
         array (
             0 => __DIR__ . '/..' . '/phpstan/phpdoc-parser/src',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Tld\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Tld\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Tld',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Template\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Template\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/EmailTemplate',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Ssl\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Ssl\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Ssl',
         ),
-        'Openprovider\\Api\\Rest\\Client\\SpamExpert\\' => 
+        'Openprovider\\Api\\Rest\\Client\\SpamExpert\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/SpamExpert',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Person\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Person\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Person',
         ),
-        'Openprovider\\Api\\Rest\\Client\\License\\' => 
+        'Openprovider\\Api\\Rest\\Client\\License\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/License',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Helpers\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Helpers\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Helpers',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Domain\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Domain\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Domain',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Dns\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Dns\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Dns',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Billing\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Billing\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Billing',
         ),
-        'Openprovider\\Api\\Rest\\Client\\Auth\\' => 
+        'Openprovider\\Api\\Rest\\Client\\Auth\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src/Auth',
         ),
-        'Openprovider\\Api\\Rest\\Client\\' => 
+        'Openprovider\\Api\\Rest\\Client\\' =>
         array (
             0 => __DIR__ . '/..' . '/openprovider/rest-client-php/src',
         ),
-        'OpenProvider\\WhmcsRegistrar\\' => 
+        'OpenProvider\\WhmcsRegistrar\\' =>
         array (
             0 => __DIR__ . '/../..' . '/',
         ),
-        'OpenProvider\\' => 
+        'OpenProvider\\' =>
         array (
             0 => __DIR__ . '/../..' . '/OpenProvider',
         ),
-        'Mockery\\' => 
+        'Mockery\\' =>
         array (
             0 => __DIR__ . '/..' . '/mockery/mockery/library/Mockery',
         ),
-        'Laravel\\SerializableClosure\\' => 
+        'Laravel\\SerializableClosure\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/serializable-closure/src',
         ),
-        'Invoker\\' => 
+        'Invoker\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-di/invoker/src',
         ),
-        'GuzzleHttp6\\Psr7\\' => 
+        'GuzzleHttp6\\Psr7\\' =>
         array (
             0 => __DIR__ . '/../..' . '/vendor-static/guzzlehttp/psr7/src',
         ),
-        'GuzzleHttp6\\Promise\\' => 
+        'GuzzleHttp6\\Promise\\' =>
         array (
             0 => __DIR__ . '/../..' . '/vendor-static/guzzlehttp/promises/src',
         ),
-        'GuzzleHttp6\\' => 
+        'GuzzleHttp6\\' =>
         array (
             0 => __DIR__ . '/../..' . '/vendor-static/guzzlehttp/guzzle/src',
         ),
-        'Doctrine\\Instantiator\\' => 
+        'Doctrine\\Instantiator\\' =>
         array (
             0 => __DIR__ . '/..' . '/doctrine/instantiator/src/Doctrine/Instantiator',
         ),
-        'Doctrine\\Deprecations\\' => 
+        'Doctrine\\Deprecations\\' =>
         array (
             0 => __DIR__ . '/..' . '/doctrine/deprecations/src',
         ),
-        'DeepCopy\\' => 
+        'DeepCopy\\' =>
         array (
             0 => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy',
         ),
-        'DI\\' => 
+        'DI\\' =>
         array (
             0 => __DIR__ . '/..' . '/php-di/php-di/src',
         ),
