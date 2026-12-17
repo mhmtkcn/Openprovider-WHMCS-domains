@@ -83,7 +83,20 @@ class RenewHookControllerTest extends TestCase
 
         $result = $this->RenewHookController->processRenewal($params);
 
-        $this->assertTrue($result);
+        $this->assertSame(['success' => true], $result);
+    }
+
+    public function test_missing_period_does_not_schedule_renewal(): void
+    {
+        $domain = (object) ['registrar' => 'other', 'domain' => 'example.org', 'expirydate' => '2027-05-01'];
+        $this->mockedCapsule->shouldReceive('table')->with('tbldomains')->andReturnSelf()
+            ->shouldReceive('find')->with(2)->andReturn($domain);
+        $this->mockedScheduledDomainTransfer->shouldReceive('where')->with('domain', 'example.org')
+            ->andReturnSelf()->shouldReceive('firstOrFail')->andReturn((object) ['status' => 'SCH']);
+        $this->mockedScheduledDomainRenewal->shouldNotReceive('save');
+        $this->mockedApi->shouldNotReceive('modifyScheduledTransferDate');
+
+        $this->assertFalse($this->RenewHookController->processRenewal(['params' => ['domainid' => 2]]));
     }
 
     public function test_renewal_with_other_registrar_scheduled_for_transfer()
@@ -92,7 +105,11 @@ class RenewHookControllerTest extends TestCase
         $test_domain_id = 2;
         $params ['params']['domainid'] = $test_domain_id;
 
+        $params['params']['regperiod'] = '2';
+        $this->mockedApi->shouldReceive('modifyScheduledTransferDate')->once();
         $result_class = $this->mockedScheduledDomainRenewal;
+        $result_class->id = $test_domain_id;
+        $result_class->expirydate = '2027-05-01';
         $result_class->domain = $test_domain;
         $result_class->registrar = 'other registrar';
 
@@ -123,7 +140,8 @@ class RenewHookControllerTest extends TestCase
 
         $result = $this->RenewHookController->processRenewal($params);
 
-        $this->assertEquals($result, $expected_result);
+        $this->assertSame('2029-05-01', $this->mockedScheduledDomainRenewal->new_expiry_date->toDateString());
+        $this->assertEquals($expected_result, $result);
     }
 
     public function test_renewal_with_other_registrar_scheduled_for_transfer_but_not_stored_in_local_table()
@@ -132,7 +150,11 @@ class RenewHookControllerTest extends TestCase
         $test_domain_id = 2;
         $params ['params']['domainid'] = $test_domain_id;
 
+        $params['params']['regperiod'] = '2';
+        $this->mockedApi->shouldReceive('modifyScheduledTransferDate')->once();
         $result_class = $this->mockedScheduledDomainRenewal;
+        $result_class->id = $test_domain_id;
+        $result_class->expirydate = '2027-05-01';
         $result_class->domain = $test_domain;
         $result_class->registrar = 'other registrar';
 
@@ -176,7 +198,8 @@ class RenewHookControllerTest extends TestCase
 
         $result = $this->RenewHookController->processRenewal($params);
 
-        $this->assertEquals($result, $expected_result);
+        $this->assertSame('2029-05-01', $this->mockedScheduledDomainRenewal->new_expiry_date->toDateString());
+        $this->assertEquals($expected_result, $result);
     }
 
     public function test_renewal_with_other_registrar_not_scheduled_for_transfer()
@@ -322,7 +345,7 @@ class RenewHookControllerTest extends TestCase
      * setUp
      *
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->mockedCore = Mockery::mock(Core::class);
         $this->mockedScheduledDomainTransfer = Mockery::mock(ScheduledDomainTransfer::class);
@@ -343,7 +366,7 @@ class RenewHookControllerTest extends TestCase
         );
     }
 
-    public function tearDown()
+    public function tearDown(): void
     {
         // Add Mockery results.
         $this->addToAssertionCount(

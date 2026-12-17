@@ -60,7 +60,7 @@ class SynchroniseControllerTest extends TestCase
          * TEST updateScheduledDomainTransferTable
          */
 
-        $this->mockedApi->shouldreceive('searchDomain')
+        $this->mockedApi->shouldreceive('searchDomain')->once()
             ->with([
                 'offset' => 0,
                 'limit' => 1000,
@@ -91,7 +91,7 @@ class SynchroniseControllerTest extends TestCase
             ]
         ];
 
-        $this->mockedApi->shouldreceive('searchDomain')
+        $this->mockedApi->shouldreceive('searchDomain')->once()
             ->with([
                 'offset' => 0,
                 'limit' => 1000,
@@ -194,7 +194,7 @@ class SynchroniseControllerTest extends TestCase
      */
     public function test_no_finished_scheduled_domain_transfer()
     {
-        $this->mockedScheduledDomainTransfer->shouldReceive('whereRaw')
+        $this->mockedScheduledDomainTransfer->shouldReceive('where')
             ->andReturn($this->mockedScheduledDomainTransfer)
             ->shouldReceive('where')
             ->andReturn($this->mockedScheduledDomainTransfer)
@@ -230,8 +230,8 @@ class SynchroniseControllerTest extends TestCase
             'expirationDate' => '2099-09-09'
         ];
 
-        $this->mockedScheduledDomainTransfer->shouldReceive('whereRaw')
-            ->with('DATE(cron_run_date) <> DATE(NOW())')
+        $this->mockedScheduledDomainTransfer->shouldReceive('where')
+            ->with('run_id', '!=', Mockery::type('int'))
             ->andReturn($this->mockedScheduledDomainTransfer)
             ->shouldReceive('where')
             ->with('domain_id', '!=', null)
@@ -278,7 +278,7 @@ class SynchroniseControllerTest extends TestCase
             ->andReturn($this->mockedScheduledDomainTransfer)
             ->shouldReceive('whereHas')
             ->andReturn($this->mockedScheduledDomainTransfer)
-            ->shouldReceive('get')
+            ->shouldReceive('get')->once()
             ->andReturn([]);;// Should be class Illuminate\Database\Eloquent\Collection
 
         $this->SynchroniseController->processDomainsWithDisabledAutorenewal();
@@ -322,7 +322,7 @@ class SynchroniseControllerTest extends TestCase
      * setUp
      *
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->mockedCore = Mockery::mock(Core::class);
         $this->mockedDomain = Mockery::mock(Domain::class);
@@ -343,7 +343,7 @@ class SynchroniseControllerTest extends TestCase
         );
     }
 
-    public function tearDown()
+    public function tearDown(): void
     {
         // Add Mockery results.
         $this->addToAssertionCount(
